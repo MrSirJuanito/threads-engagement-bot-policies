@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Mister Sir Engagement Bot</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            font-size: 0.95em;
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 40px 30px;
+        }
+        
+        .meta-info {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #eee;
+            flex-wrap: wrap;
+        }
+        
+        .meta-item {
+            flex: 1;
+            min-width: 150px;
+        }
+        
+        .meta-label {
+            font-size: 0.9em;
+            color: #666;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .meta-value {
+            font-size: 1em;
+            color: #333;
+            margin-top: 5px;
+        }
+        
+        h2 {
+            color: #667eea;
+            font-size: 1.5em;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+        }
+        
+        h3 {
+            color: #555;
+            font-size: 1.1em;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        ul, ol {
+            margin: 15px 0 15px 30px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        strong {
+            color: #333;
+            font-weight: 600;
+        }
+        
+        code {
+            background: #f5f5f5;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            color: #d63384;
+        }
+        
+        a {
+            color: #667eea;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s;
+        }
+        
+        a:hover {
+            border-bottom-color: #667eea;
+        }
+        
+        .highlight {
+            background: #fff3cd;
+            padding: 15px;
+            border-left: 4px solid #ffc107;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        
+        .highlight strong {
+            color: #856404;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        table th {
+            background: #f5f5f5;
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+            color: #333;
+            border-bottom: 2px solid #ddd;
+        }
+        
+        table td {
+            padding: 12px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        table tr:hover {
+            background: #f9f9f9;
+        }
+        
+        .footer {
+            background: #f5f5f5;
+            padding: 30px;
+            text-align: center;
+            border-top: 2px solid #eee;
+            color: #666;
+            font-size: 0.9em;
+        }
+        
+        .footer-meta {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 15px;
+        }
+        
+        .toc {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 6px;
+            margin: 25px 0;
+        }
+        
+        .toc h3 {
+            margin-top: 0;
+        }
+        
+        .toc ul {
+            list-style: none;
+            margin-left: 0;
+        }
+        
+        .toc li {
+            margin-bottom: 5px;
+        }
+        
+        .toc a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                border-radius: 0;
+            }
+            
+            .header {
+                padding: 30px 20px;
+            }
+            
+            .header h1 {
+                font-size: 1.5em;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+            
+            h2 {
+                font-size: 1.3em;
+            }
+            
+            .meta-info {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+        
+        .badge {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+        
+        .badge.required {
+            background: #dc3545;
+        }
+        
+        .badge.optional {
+            background: #6c757d;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔒 Privacy Policy</h1>
+            <p>Mister Sir Social Engagement Assistant</p>
+        </div>
+        
+        <div class="content">
+            <div class="meta-info">
+                <div class="meta-item">
+                    <div class="meta-label">Last Updated</div>
+                    <div class="meta-value">December 22, 2026</div>
+                </div>
+                <div class="meta-item">
+                    <div class="meta-label">Effective Date</div>
+                    <div class="meta-value">December 22, 2026</div>
+                </div>
+                <div class="meta-item">
+                    <div class="meta-label">Version</div>
+                    <div class="meta-value">1.0</div>
+                </div>
+            </div>
+            
+            <div class="toc">
+                <h3>📋 Quick Navigation</h3>
+                <ul>
+                    <li><a href="#overview">1. Overview</a></li>
+                    <li><a href="#data-collection">2. Data We Collect</a></li>
+                    <li><a href="#data-usage">3. How We Use Your Data</a></li>
+                    <li><a href="#security">4. Data Storage & Security</a></li>
+                    <li><a href="#retention">5. Data Retention</a></li>
+                    <li><a href="#rights">6. User Rights & Control</a></li>
+                    <li><a href="#third-party">7. Third-Party Services</a></li>
+                    <li><a href="#gdpr">8. Data Processing Agreement (GDPR Compliance)</a></li>
+                    <li><a href="#children">9. Children's Privacy</a></li>
+                    <li><a href="#international">10. International Data Transfers</a></li>
+                    <li><a href="#policy-updates">11. Policy Updates</a></li>
+                    <li><a href="#contact">12. Contact Information</a></li>
+                    <li><a href="#compliance">13. Compliance Statement</a></li>
+                    <li><a href="#breach">14. Data Breach Notification</a></li>
+                    <li><a href="#cookies">15. Cookies and Tracking</a></li>
+                    <li><a href="#automated">16. Automated Decision Making</a></li>
+                </ul>
+            </div>
+            
+            <h2 id="overview">1. Overview</h2>
+            <p>
+                This Privacy Policy explains how the <strong>"Mister Sir Social Engagement Assistant"</strong> (hereinafter "Service") collects, uses, stores, and protects data. The Service is an AI-powered tool that discovers, analyzes, and helps publish comments on Meta's Threads platform for Mister Sir (a musical band based in Belgrade).
+            </p>
+            
+            <h2 id="data-collection">2. Data We Collect</h2>
+            
+            <h3>2.1 Threads Posts Data</h3>
+            <p>When searching Threads for public discussions, we collect:</p>
+            <ul>
+                <li>Post ID</li>
+                <li>Post text/content</li>
+                <li>Author username (public)</li>
+                <li>Post creation date</li>
+                <li>Engagement metrics (likes, replies, reposts)</li>
+                <li>Post URL/link</li>
+            </ul>
+            <p><strong>Note:</strong> We only search and collect publicly available posts. We do not collect private messages or restricted content.</p>
+            
+            <h3>2.2 Generated Content</h3>
+            <p>When AI analyzes posts, we store:</p>
+            <ul>
+                <li>Relevance scoring (0-100)</li>
+                <li>Generated comment variants</li>
+                <li>AI analysis reasoning</li>
+                <li>Approval decisions (approved/rejected)</li>
+                <li>Published comment IDs and timestamps</li>
+            </ul>
+            
+            <h3>2.3 Operational Data</h3>
+            <ul>
+                <li>Workflow execution logs</li>
+                <li>API request/response records</li>
+                <li>Error logs and diagnostics</li>
+                <li>Timestamps of all operations</li>
+            </ul>
+            
+            <h3>2.4 User Approval Data</h3>
+            <ul>
+                <li>Your Telegram user ID</li>
+                <li>Comments you approve or reject</li>
+                <li>Edits you make to comments</li>
+                <li>Your approval timestamp</li>
+            </ul>
+            
+            <h2 id="data-usage">3. How We Use Your Data</h2>
+            <p>We use collected data for:</p>
+            <ul>
+                <li><strong>Core Service:</strong> Finding and analyzing Threads posts</li>
+                <li><strong>Content Generation:</strong> Creating contextually-aware comment suggestions via AI (OpenAI GPT-4)</li>
+                <li><strong>Publishing:</strong> Posting approved comments to Threads via official Threads API</li>
+                <li><strong>Analytics:</strong> Tracking engagement metrics on published comments</li>
+                <li><strong>Optimization:</strong> Improving AI accuracy based on approval patterns</li>
+                <li><strong>Logging:</strong> Maintaining audit trail for troubleshooting and compliance</li>
+            </ul>
+            
+            <h2 id="security">4. Data Storage & Security</h2>
+            
+            <h3>4.1 Storage Location</h3>
+            <ul>
+                <li>Primary: PostgreSQL database (self-hosted or managed cloud)</li>
+                <li>Backups: Daily encrypted backups</li>
+                <li>Logs: n8n execution logs (self-hosted or n8n cloud)</li>
+            </ul>
+            
+            <h3>4.2 Data Access</h3>
+            <p>Only the band and authorized users can access stored data. No third parties have access except:</p>
+            <ul>
+                <li>OpenAI (for AI analysis of post text)</li>
+                <li>Meta (via official Threads API)</li>
+                <li>Telegram (for approval notifications)</li>
+            </ul>
+            
+            <h3>4.3 Security Measures</h3>
+            <ul>
+                <li>API credentials stored in encrypted <code>.env</code> files</li>
+                <li>HTTPS/SSL for all API communications</li>
+                <li>Database password protection</li>
+                <li>Regular security audits</li>
+                <li>No hardcoded secrets in code repositories</li>
+                <li>Access control and authentication mechanisms</li>
+            </ul>
+            
+            <h2 id="retention">5. Data Retention</h2>
+            <table>
+                <tr>
+                    <th>Data Type</th>
+                    <th>Retention Period</th>
+                </tr>
+                <tr>
+                    <td>Posts Found</td>
+                    <td>30 days, then archived</td>
+                </tr>
+                <tr>
+                    <td>Analyses & Approvals</td>
+                    <td>Retained indefinitely</td>
+                </tr>
+                <tr>
+                    <td>Published Comments</td>
+                    <td>Retained indefinitely</td>
+                </tr>
+                <tr>
+                    <td>Operational Logs</td>
+                    <td>7 days</td>
+                </tr>
+                <tr>
+                    <td>Backups</td>
+                    <td>30 days</td>
+                </tr>
+                <tr>
+                    <td>User Approval History</td>
+                    <td>90 days, then archived</td>
+                </tr>
+            </table>
+            
+            <h2 id="rights">6. User Rights & Control</h2>
+            <p>You can:</p>
+            <ul>
+                <li>Request a data export (all stored posts, analyses, decisions)</li>
+                <li>Delete specific posts or analyses from our database</li>
+                <li>Adjust retention settings (by contacting the band)</li>
+                <li>Opt-out of AI-generated suggestions</li>
+                <li>Review the AI system prompt used for analysis</li>
+                <li>Request erasure of your approval data</li>
+            </ul>
+            
+            <h2 id="third-party">7. Third-Party Services</h2>
+            <p>This Service integrates with:</p>
+            
+            <h3>7.1 Meta Threads API</h3>
+            <ul>
+                <li><strong>Purpose:</strong> Searching public posts and publishing comments</li>
+                <li><strong>Data Shared:</strong> Your authorization token, post IDs, comment text</li>
+                <li><strong>Privacy:</strong> Governed by <a href="https://www.meta.com/privacy/" target="_blank">Meta's Privacy Policy</a></li>
+            </ul>
+            
+            <h3>7.2 OpenAI API</h3>
+            <ul>
+                <li><strong>Purpose:</strong> Analyzing post relevance and generating comment suggestions</li>
+                <li><strong>Data Shared:</strong> Post text (without personally identifiable author information)</li>
+                <li><strong>Privacy:</strong> Governed by <a href="https://openai.com/privacy/" target="_blank">OpenAI's Privacy Policy</a></li>
+                <li><strong>Note:</strong> Posts are processed for analysis but not stored by OpenAI beyond processing</li>
+            </ul>
+            
+            <h3>7.3 Telegram Bot API</h3>
+            <ul>
+                <li><strong>Purpose:</strong> Sending approval notifications and receiving decisions</li>
+                <li><strong>Data Shared:</strong> Your Telegram user ID, post summaries, comment variants</li>
+                <li><strong>Privacy:</strong> Governed by <a href="https://telegram.org/privacy" target="_blank">Telegram's Privacy Policy</a></li>
+            </ul>
+            
+            <h3>7.4 n8n (Workflow Platform)</h3>
+            <ul>
+                <li><strong>Purpose:</strong> Orchestrating workflows and logging execution</li>
+                <li><strong>Data Shared:</strong> Depends on self-hosted vs. cloud deployment</li>
+                <li><strong>Privacy:</strong> <a href="https://n8n.io/privacy/" target="_blank">n8n Privacy Policy</a></li>
+            </ul>
+            
+            <h3>7.5 PostgreSQL</h3>
+            <ul>
+                <li><strong>Purpose:</strong> Data storage and analytics</li>
+                <li><strong>Data Shared:</strong> All operational and content data</li>
+                <li><strong>Privacy:</strong> Depends on hosting provider (self-hosted or managed service)</li>
+            </ul>
+            
+            <h2 id="gdpr">8. Data Processing Agreement (GDPR Compliance)</h2>
+            <p>Under GDPR and similar regulations:</p>
+            <ul>
+                <li><strong>Legal Basis:</strong> Legitimate interest (band promotional activity)</li>
+                <li><strong>Data Controller:</strong> Mister Sir (the band)</li>
+                <li><strong>Data Processor:</strong> Service operators</li>
+                <li><strong>Processing Activities:</strong> Collection, analysis, publishing, tracking</li>
+            </ul>
+            
+            <h3>Your Rights:</h3>
+            <div class="highlight">
+                <ul>
+                    <li><strong>Right to access:</strong> Request copy of your data</li>
+                    <li><strong>Right to rectification:</strong> Correct inaccurate data</li>
+                    <li><strong>Right to erasure:</strong> Request deletion of data ("right to be forgotten")</li>
+                    <li><strong>Right to restrict:</strong> Limit how data is processed</li>
+                    <li><strong>Right to data portability:</strong> Export data in standard format</li>
+                    <li><strong>Right to object:</strong> Opt-out of certain processing</li>
+                    <li><strong>Right to lodge complaint:</strong> Contact your data protection authority</li>
+                </ul>
+            </div>
+            
+            <h3>Data Subject Requests:</h3>
+            <p>To exercise any of these rights, contact: <a href="mailto:docshans1@gmail.com">docshans1@gmail.com</a></p>
+            
+            <h2 id="children">9. Children's Privacy</h2>
+            <p>
+                This Service is not intended for use by children under 13 years old. We do not knowingly collect data from children. If we become aware that a child has provided personal information, we will delete such data immediately.
+            </p>
+            
+            <h2 id="international">10. International Data Transfers</h2>
+            <p>
+                The Service processes data in multiple jurisdictions:
+            </p>
+            <ul>
+                <li><strong>EU/Serbia:</strong> Primary storage</li>
+                <li><strong>US:</strong> OpenAI API processing (data processed under Standard Contractual Clauses)</li>
+                <li><strong>Global:</strong> Telegram and Meta infrastructure</li>
+            </ul>
+            <p>
+                We ensure adequate safeguards for all international transfers under GDPR and similar regulations.
+            </p>
+            
+            <h2 id="policy-updates">11. Policy Updates</h2>
+            <p>
+                We may update this Privacy Policy periodically. Changes will be posted here with an updated "Last Updated" date. Continued use of the Service constitutes acceptance of updated terms.
+            </p>
+            
+            <h2 id="contact">12. Contact Information</h2>
+            <p><strong>For questions about this Privacy Policy or data practices:</strong></p>
+            <ul>
+                <li><strong>Mister Sir Band</strong> - Belgrade, Serbia</li>
+                <li><strong>Email:</strong> <a href="mailto:docshans1@gmail.com">docshans1@gmail.com</a></li>
+                <li><strong>GitHub Repository:</strong> <a href="https://github.com/antonio-wde/threads-engagement-bot-policies" target="_blank">threads-engagement-bot-policies</a></li>
+                <li><strong>Data Subject Requests:</strong> Submit requests via GitHub Issues or email to the band contact.</li>
+                <li><strong>Meta Platforms, Inc.:</strong> <a href="https://www.facebook.com/help/contact/1942272342431968" target="_blank">Contact Meta</a></li>
+            </ul>
+            
+            <h2 id="compliance">13. Compliance Statement</h2>
+            <p>This Service complies with:</p>
+            <ul>
+                <li><strong>GDPR</strong> (EU General Data Protection Regulation)</li>
+                <li><strong>CCPA</strong> (California Consumer Privacy Act)</li>
+                <li><strong>Meta Platforms Terms of Service</strong> (<a href="https://www.facebook.com/terms" target="_blank">https://www.facebook.com/terms</a>)</li>
+                <li><strong>OpenAI Terms of Service</strong> (<a href="https://openai.com/terms" target="_blank">https://openai.com/terms</a>)</li>
+                <li><strong>Telegram Terms of Service</strong> (<a href="https://telegram.org/tos" target="_blank">https://telegram.org/tos</a>)</li>
+                <li><strong>Applicable local data protection laws</strong> in Serbia and EU</li>
+            </ul>
+            
+            <h2 id="breach">14. Data Breach Notification</h2>
+            <p>
+                In the event of a data breach involving personal data:
+            </p>
+            <ul>
+                <li>We will notify affected individuals within 72 hours (where required by law)</li>
+                <li>We will inform relevant data protection authorities</li>
+                <li>We will provide details of the breach and remedial actions</li>
+            </ul>
+            
+            <h2 id="cookies">15. Cookies and Tracking</h2>
+            <p>
+                This Service does not use cookies or tracking technologies. However, third-party services (Meta, OpenAI, Telegram) may use their own tracking mechanisms as governed by their respective privacy policies.
+            </p>
+            
+            <h2 id="automated">16. Automated Decision Making</h2>
+            <p>
+                The Service uses AI (OpenAI GPT-4) for automated analysis and scoring of posts. This is a decision aid, not a final decision. All publishing decisions require human approval.
+            </p>
+        </div>
+        
+        <div class="footer">
+            <div class="footer-meta">
+                <span><strong>Version:</strong> 1.0</span>
+                <span><strong>Status:</strong> Effective</span>
+                <span><strong>Last Reviewed:</strong> December 22, 2026</span>
+            </div>
+            <p>By using this Service, you acknowledge that you have read and understood this Privacy Policy.</p>
+            <p style="margin-top: 15px; font-size: 0.85em;">
+                © 2026 Mister Sir. All rights reserved.
+            </p>
+        </div>
+    </div>
+</body>
+</html>

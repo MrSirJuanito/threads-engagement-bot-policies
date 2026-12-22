@@ -1,0 +1,38 @@
+# System files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# IDE
+*.sublime-project
+*.sublime-workspace
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+
+# Node (if used)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build/Output
+dist/
+build/
+
+# Private
+*.private
+secrets/
