@@ -18,7 +18,7 @@ git commit -m "Initial: Privacy policy for Mister Sir Engagement Bot"
 
 # Add remote (replace YOUR_USERNAME)
 git branch -M main
-git remote add origin https://github.com/antonio-wde/threads-engagement-bot-policies.git
+git remote add origin https://github.com/MrSirJuanito/threads-engagement-bot-policies.git
 
 # Push
 git push -u origin main
@@ -39,7 +39,7 @@ git push -u origin main
 
 **Result:** GitHub will show your URL:
 ```
-✅ Your site is live at: https://antonio-wde.github.io/threads-engagement-bot-policies/
+✅ Your site is live at: https://mrsirjuanito.github.io/threads-engagement-bot-policies/
 ```
 
 ---
@@ -48,7 +48,7 @@ git push -u origin main
 
 Open in browser:
 ```
-https://antonio-wde.github.io/threads-engagement-bot-policies/
+https://mrsirjuanito.github.io/threads-engagement-bot-policies/
 ```
 
 You should see:
@@ -68,7 +68,7 @@ You should see:
 4. Find **"Privacy Policy URL"** field
 5. Paste:
    ```
-   https://antonio-wde.github.io/threads-engagement-bot-policies/
+   https://mrsirjuanito.github.io/threads-engagement-bot-policies/
    ```
 6. Click **Save**
 7. Meta will verify the URL (should show ✓)

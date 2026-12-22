@@ -170,7 +170,7 @@ For questions about this Privacy Policy or data practices:
 - Location: Belgrade, Serbia
 
 **GitHub Repository:**
-- https://github.com/antonio-wde/threads-engagement-bot-policies
+- https://github.com/MrSirJuanito/threads-engagement-bot-policies
 
 **Data Subject Requests:**
 Submit requests via GitHub Issues or email to the band contact.

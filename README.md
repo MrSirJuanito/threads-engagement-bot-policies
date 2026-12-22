@@ -13,7 +13,7 @@ This repository contains the official privacy policy for the **Mister Sir Social
 This repository is hosted on GitHub Pages at:
 
 ```
-https://antonio-wde.github.io/threads-engagement-bot-policies/
+https://mrsirjuanito.github.io/threads-engagement-bot-policies/
 ```
 
 ## ✅ Meta Developer Registration
@@ -23,7 +23,7 @@ To use this privacy policy with Meta Developer App:
 1. Go to your Meta Developer App Dashboard
 2. Navigate to: **Settings → Basic**
 3. Find the **"Privacy Policy URL"** field
-4. Enter: `https://antonio-wde.github.io/threads-engagement-bot-policies/`
+4. Enter: `https://mrsirjuanito.github.io/threads-engagement-bot-policies/`
 5. Click **Save**
 6. Meta will verify the URL and display a checkmark
 
@@ -96,7 +96,7 @@ For privacy-related questions:
 
 - **Band:** Mister Sir
 - **Location:** Belgrade, Serbia
-- **GitHub:** [antonio-wde](https://github.com/antonio-wde)
+- **GitHub:** [MrSirJuanito](https://github.com/MrSirJuanito)
 
 ## ⚖️ Legal Notice
 
@@ -106,6 +106,6 @@ For legal review or questions, please contact the band directly.
 
 ---
 
-**Repository:** [threads-engagement-bot-policies](https://github.com/antonio-wde/threads-engagement-bot-policies)  
+**Repository:** [threads-engagement-bot-policies](https://github.com/MrSirJuanito/threads-engagement-bot-policies)  
 **Version:** 1.0  
 **Last Updated:** December 22, 2024
